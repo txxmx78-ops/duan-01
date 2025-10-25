@@ -109,7 +109,8 @@ body {
 }
 
 .header .main-content,
-.hero .main-content {
+.hero .main-content,
+.popular-courses .main-content {
   width: 1170px;
   margin: 0 auto;
 }
@@ -176,6 +177,7 @@ body {
 .hero {
   background-color: var(--background-color);
   padding-top: 73px;
+  padding-bottom: 64px;
 }
 
 .hero .hero-left {
@@ -325,3 +327,5 @@ body {
 .hero-right .item:last-child {
   margin-left: 28px;
 }
+
+/* ------------------ Phần Our Popular Courses ------------------ */
