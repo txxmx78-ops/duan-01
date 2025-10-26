@@ -329,3 +329,260 @@ body {
 }
 
 /* ------------------ Phần Our Popular Courses ------------------ */
+
+.popular-courses .main-content {
+  padding-top: 200px;
+  padding-bottom: 200px;
+}
+
+.popular-courses .title {
+  color: #171100;
+  font-family: var(--font-heading);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.26;
+  letter-spacing: -0.76px;
+  margin-bottom: 16px;
+}
+
+.popular-courses .title-description {
+  width: 458px;
+  color: #5f5b53;
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.67;
+  margin-bottom: 55px;
+}
+
+.popular-courses .courses-list {
+  display: flex;
+  position: relative;
+}
+.popular-courses .courses-list .arrow {
+  position: absolute;
+  display: flex;
+  width: 98px;
+  height: 40px;
+  justify-content: space-between;
+  top: -137px;
+  right: 0;
+}
+
+.popular-courses .courses-list .arrow img {
+  width: 40px;
+  height: 40px;
+}
+
+.popular-courses .courses-list .img-course {
+  width: 370px;
+  height: 278px;
+}
+
+.popular-courses .courses-list h3 {
+  color: #171100;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.67;
+  margin-bottom: 6px;
+}
+
+.popular-courses .courses-list .description {
+  width: 326px;
+  color: #5f5b53;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.86;
+  margin-bottom: 22px;
+}
+
+.popular-courses .courses-list .price-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.popular-courses .courses-list .price {
+  color: #171100;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.67;
+}
+
+.popular-courses .courses-list .item {
+  margin-right: 30px;
+  border-radius: 12px;
+  box-shadow: 0 18px 36px 0 rgba(0, 0, 0, 0.05);
+}
+
+.popular-courses .courses-list .item:last-of-type {
+  margin-right: 0;
+}
+
+.popular-courses .courses-list .btn-book-now {
+  width: 118px;
+  height: 50px;
+  border-radius: 25px;
+  background: var(--cta-color);
+  color: #fff;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 50px;
+}
+
+.popular-courses .course-content {
+  padding: 22px;
+  position: relative;
+}
+
+.popular-courses .course-content .course-rank {
+  display: flex;
+  width: 48px;
+  height: 28px;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  left: 300px;
+  top: 22px;
+}
+
+.popular-courses .courses-list .course-rank .star {
+  width: 18px;
+  height: 18px;
+  fill: #fea31b;
+}
+
+.popular-courses .courses-list .course-rank .rank {
+  color: #fea31b;
+  font-size: 1.6rem;
+  line-height: 1.75;
+}
+
+/* ------------------ Phần testimonials ------------------ */
+
+.testimonials .main-content {
+  height: 380px;
+  background: #2e2100;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+/* .testimonials .main-content .peter {
+  margin-top: 96px;
+  margin-left: 135px;
+} */
+
+.testimonials .main-content .peter .peter-img {
+  width: 72px;
+  height: 72px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.testimonials .main-content .peter h4 {
+  width: 130px;
+  height: 34px;
+  color: #f7f7f7;
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.42;
+}
+
+.testimonials .main-content .peter p {
+  width: 159px;
+  height: 26px;
+  color: #bfbcb2;
+  font-size: 1.4rem;
+  line-height: 1.86;
+}
+
+.testimonials .main-content .peter .dot-img {
+  width: 30px;
+  height: 6px;
+  margin-top: 28px;
+  display: block;
+}
+
+.testimonials .main-content .quote p {
+  width: 740px;
+  height: 160px;
+  color: #fff;
+  font-size: 2.6rem;
+  font-style: italic;
+  line-height: 1.54;
+}
+.testimonials .main-content .quote img {
+  margin-left: -30px;
+}
+
+/* ------------------ Phần features ------------------ */
+
+.features .main-content {
+  padding-top: 200px;
+  padding-bottom: 200px;
+}
+
+.features .main-content .learner {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+.features .main-content .learner .pic1 {
+  width: 270px;
+  height: 404px;
+  margin-right: 30px;
+  margin-top: 34px;
+}
+
+.features .main-content .learner .pic2 {
+  width: 270px;
+  height: 405px;
+  margin-right: 130px;
+}
+
+.features .main-content .learner .outcomes {
+  align-content: center;
+}
+.features .main-content .learner .outcomes h2 {
+  width: 470px;
+  height: 96px;
+  color: #171100;
+  font-family: var(--font-heading);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.26;
+  letter-spacing: -0.76px;
+  margin-bottom: 16px;
+}
+
+.features .main-content .learner .outcomes p:first-of-type {
+  width: 458px;
+  height: 84px;
+  color: #5f5b53;
+  font-size: 1.6rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.features .main-content .learner .outcomes p:last-of-type {
+  width: 458px;
+  height: 28px;
+  color: #5f5b53;
+  font-size: 1.6rem;
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.features .main-content .learner .outcomes .btn-sign-up {
+  width: 137px;
+  height: 50px;
+  border-radius: 26px;
+  background: var(--cta-color);
+  color: #fff;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.75;
+}
